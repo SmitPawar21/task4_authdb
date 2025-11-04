@@ -8,5 +8,7 @@
     "mongoose": "^8.19.2"
   },
   "type": "module",
-  "start": "node index.js"
+  "scripts": {
+    "start": "node index.js"
+  }
 }
